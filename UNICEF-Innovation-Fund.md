@@ -8,7 +8,7 @@ The Cohorts and companies belonging to each are listed below:
 
  - Utopixar /[Coinsence](https://github.com/FOSSRIT/librecorps/wiki/Coinsense)
  - [Atix Labs](https://github.com/FOSSRIT/librecorps/wiki/Atix-Labs)
- - One Smart / OS City
+ - [One Smart / OS City](https://github.com/FOSSRIT/librecorps/wiki/One-Smart---OS-City)
 
 ## VR/XR Cohort
 

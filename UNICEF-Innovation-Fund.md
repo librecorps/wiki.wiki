@@ -7,7 +7,7 @@ The Cohorts and companies belonging to each are listed below:
 ## BlockChain Cohort
 
  - Utopixar /[Coinsence](https://github.com/FOSSRIT/librecorps/wiki/Coinsense)
- - [Atix Labs](https://github.com/FOSSRIT/librecorps/wiki/AtixLabs)
+ - [Atix Labs](https://github.com/FOSSRIT/librecorps/wiki/Atix-Labs)
  - One Smart / OS City
 
 ## VR/XR Cohort

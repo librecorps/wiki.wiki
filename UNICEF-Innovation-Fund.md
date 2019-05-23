@@ -13,3 +13,9 @@ The Cohorts and companies belonging to each are listed below:
 ## VR/XR Cohort
 
 ## BMGF (Bill & Melinda Gates Foundation) Cohort
+
+ - Macro Eyes
+ - Snapvaxx
+ - Har Zindagi
+ - Tupaia
+ - TrueCover

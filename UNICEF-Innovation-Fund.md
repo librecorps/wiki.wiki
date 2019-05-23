@@ -14,7 +14,7 @@ The Cohorts and companies belonging to each are listed below:
 
 ## BMGF (Bill & Melinda Gates Foundation) Cohort
 
- - Macro Eyes
+ - [Macro Eyes](https://github.com/FOSSRIT/librecorps/wiki/Macro-Eyes)
  - Snapvaxx
  - Har Zindagi
  - Tupaia

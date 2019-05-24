@@ -9,10 +9,9 @@ The Cohorts and companies belonging to each are listed below:
  - Utopixar /[Coinsence](https://github.com/FOSSRIT/librecorps/wiki/Coinsense)
  - [Atix Labs](https://github.com/FOSSRIT/librecorps/wiki/Atix-Labs)
  - [One Smart / OS City](https://github.com/FOSSRIT/librecorps/wiki/One-Smart---OS-City)
-<!-- Placeholder links -->
  - [Prescrypto](https://github.com/FOSSRIT/librecorps/wiki/Prescrypto)
- - [StaTwig](https://www.duckduckgo.com)
- - [W3 Engineers](https://www.duckduckgo.com)
+ - [StaTwig](https://github.com/FOSSRIT/librecorps/wiki/StaTwig)
+ - [W3 Engineers](https://github.com/FOSSRIT/librecorps/wiki/W3-Engineers)
 
 
 ## VR/XR Cohort

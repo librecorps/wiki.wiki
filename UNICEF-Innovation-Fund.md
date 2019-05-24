@@ -10,7 +10,7 @@ The Cohorts and companies belonging to each are listed below:
  - [Atix Labs](https://github.com/FOSSRIT/librecorps/wiki/Atix-Labs)
  - [One Smart / OS City](https://github.com/FOSSRIT/librecorps/wiki/One-Smart---OS-City)
 <!-- Placeholder links -->
- - [Prescrypto](https://www.duckduckgo.com)
+ - [Prescrypto](https://github.com/FOSSRIT/librecorps/wiki/Prescrypto)
  - [StaTwig](https://www.duckduckgo.com)
  - [W3 Engineers](https://www.duckduckgo.com)
 

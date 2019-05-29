@@ -5,7 +5,7 @@
 
 ### [UNICEF](https://github.com/FOSSRIT/librecorps/wiki/UNICEF-Innovation-Fund)
 
-*BlockChain*
+**BlockChain**
 
 [Coinsense](https://github.com/FOSSRIT/librecorps/wiki/Coinsense)
 
@@ -19,7 +19,7 @@
 
 [W3 Engineers](https://github.com/FOSSRIT/librecorps/wiki/W3-Engineers)
 
-*BMGF*
+**BMGF**
 
 [Macro Eyes](https://github.com/FOSSRIT/librecorps/wiki/Macro-Eyes)
 

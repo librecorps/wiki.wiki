@@ -1,9 +1,7 @@
 # Wiki Map
 [Home](https://github.com/FOSSRIT/librecorps/wiki/)
 
-## Orgs
-
-### [UNICEF](https://github.com/FOSSRIT/librecorps/wiki/UNICEF-Innovation-Fund)
+## [UNICEF](https://github.com/FOSSRIT/librecorps/wiki/UNICEF-Innovation-Fund)
 
 **BlockChain**
 

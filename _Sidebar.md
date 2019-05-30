@@ -17,6 +17,8 @@
 
 [W3 Engineers](https://github.com/FOSSRIT/librecorps/wiki/W3-Engineers)
 
+**VR**
+[Nubian VR](https://github.com/FOSSRIT/librecorps/wiki/Nubian-VR)
 **BMGF**
 
 [Macro Eyes](https://github.com/FOSSRIT/librecorps/wiki/Macro-Eyes)

@@ -15,7 +15,9 @@ The Cohorts and companies belonging to each are listed below:
 
 
 ## VR/XR Cohort
+- [Afinidata](https://github.com/FOSSRIT/librecorps/wiki/Affinidata)
 - [Nubian VR](https://github.com/FOSSRIT/librecorps/wiki/Nubian-VR)
+
 
 ## BMGF (Bill & Melinda Gates Foundation) Cohort
 

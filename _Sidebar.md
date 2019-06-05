@@ -19,6 +19,8 @@
 
 **VR**
 
+[Affinidata](https://github.com/FOSSRIT/librecorps/wiki/Affinidata)
+
 [Nubian VR](https://github.com/FOSSRIT/librecorps/wiki/Nubian-VR)
 
 **BMGF**

@@ -25,7 +25,7 @@
 
 [Conative-Labs](https://github.com/FOSSRIT/librecorps/wiki/Conative-Labs)
 
-[Imisi 3D](https://www.google.com/)
+[Imisi 3D](https://github.com/FOSSRIT/librecorps/wiki/Imisi-3D)
 
 [Nubian VR](https://github.com/FOSSRIT/librecorps/wiki/Nubian-VR)
 

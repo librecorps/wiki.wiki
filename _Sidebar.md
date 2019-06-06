@@ -29,7 +29,7 @@
 
 [Nubian VR](https://github.com/FOSSRIT/librecorps/wiki/Nubian-VR)
 
-[Utopic Studio](https://www.google.com/)
+[Utopic Studio](https://github.com/FOSSRIT/librecorps/wiki/Utopic-Studio)
 
 [Veative Labs](https://www.google.com/)
 

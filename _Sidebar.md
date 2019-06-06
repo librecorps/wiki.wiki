@@ -21,7 +21,7 @@
 
 [Affinidata](https://github.com/FOSSRIT/librecorps/wiki/Affinidata)
 
-[Avyantra](https://www.google.com/)
+[Avyantra](https://github.com/FOSSRIT/librecorps/wiki/Avyntra)
 
 [Conative-Labs](https://www.google.com/)
 

@@ -23,7 +23,7 @@
 
 [Avyantra](https://github.com/FOSSRIT/librecorps/wiki/Avyntra)
 
-[Conative-Labs](https://www.google.com/)
+[Conative-Labs](https://github.com/FOSSRIT/librecorps/wiki/Conative-Labs)
 
 [Imisi 3D](https://www.google.com/)
 

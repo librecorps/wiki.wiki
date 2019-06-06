@@ -17,11 +17,21 @@
 
 [W3 Engineers](https://github.com/FOSSRIT/librecorps/wiki/W3-Engineers)
 
-**VR**
+**VR and Data Science**
 
 [Affinidata](https://github.com/FOSSRIT/librecorps/wiki/Affinidata)
 
+[Avyantra](https://www.google.com/)
+
+[Conative-Labs](https://www.google.com/)
+
+[Imisi 3D](https://www.google.com/)
+
 [Nubian VR](https://github.com/FOSSRIT/librecorps/wiki/Nubian-VR)
+
+[Utopic Studio](https://www.google.com/)
+
+[Veative Labs](https://www.google.com/)
 
 **BMGF**
 

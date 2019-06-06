@@ -31,7 +31,7 @@
 
 [Utopic Studio](https://github.com/FOSSRIT/librecorps/wiki/Utopic-Studio)
 
-[Veative Labs](https://www.google.com/)
+[Veative Labs](https://github.com/FOSSRIT/librecorps/wiki/Veative-Labs)
 
 **BMGF**
 

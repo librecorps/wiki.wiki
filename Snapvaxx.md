@@ -41,8 +41,8 @@ Eventually it turned into a social media over IVR. Targets undeserved population
 
 Newest customer is this healthcare and vaccination sector. Working to get workers to switch from paper based systems to what we have now.
 
-   - High level - rule out the MVP be end of June, test it until the end of November. Release end of January
-   - Low level - set up optical scanning stack to scan all of the paperwork, then build in IVR integration.
+ High level - rule out the MVP be end of June, test it until the end of November. Release end of January
+ Low level - set up optical scanning stack to scan all of the paperwork, then build in IVR integration.
 
 - How much of your project is currently open source?
 

@@ -88,7 +88,7 @@ No.
 There is some code review from the professor onto the Student.
 
 
-== Documentation
+## Documentation
 
 This section helps us understand the documentation culture within each cohort.
 Some teams may do this better than others, and these questions help us evaluate where each team is in terms of writing great documentation.

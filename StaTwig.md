@@ -1,19 +1,27 @@
 # Overview
-
-TODO: Needs a overview of the company, products, location, etc.
-
-# Initial Call Notes
+>Elevator pitch from the Intro Call: StaTwig is a blockchain pharmaceutical product to help the industry track the exchange of medicine, increase transparency, and help customers become more informed of a product using the blockchain.
 
 ### Current Situation
+ Working on security features right now, pushing all of their code into a [collection of repositories.](https://gitlab.com/statwig-public/SupplyChainDemo) Most of which aren't public. Their plan is to open source the user application and a few of the components, but they are not planning on releasing the blockchain components as open source.
 
-TODO: Fill in  from call and notes on Prescrypto.
 
 ### Testing
-TODO
+- Have unit tests covering about 40-50 percent of the code.
+- They test locally right now, looking to automate the process.
+- Peer reviews within the company are done on a every other day basis.
+- Do not use code health checking tools yet.
+
 ### Project Management
-TODO
+- Scrumm based management
+- Trello is their issue tracker
+- Daily and weekly meetings are held, daily is a catch up and weekly is a sprint meeting.
+
 ### Documentation
-TODO
+- Readme in the public repo is comprehensive on the architecture, explanation, and reason for the project.
+- They are looking for way to improve
+- Currently don't have a deployment guide.
 
 #### Existing Community
-TODO
+- They are taking from [MultiChain](https://www.multichain.com/) and [Ethereum](https://www.ethereum.org/) as the base of their blockchain technology.
+- They do not contribute to these projects
+- They do not have any experience developing for open source.

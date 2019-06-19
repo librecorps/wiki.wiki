@@ -18,10 +18,16 @@
 
 ### Documentation
 - Readme in the public repo is comprehensive on the architecture, explanation, and reason for the project.
-- They are looking for way to improve
+- They are looking for ways to improve
 - Currently don't have a deployment guide.
 
 #### Existing Community
 - They are taking from [MultiChain](https://www.multichain.com/) and [Ethereum](https://www.ethereum.org/) as the base of their blockchain technology.
 - They do not contribute to these projects
 - They do not have any experience developing for open source.
+
+### Additional Notes
+- Six people on the team, three back-end, two front end, and one manager.
+- They see success as people contributing code to their open source repo.
+- They stress they want help with the documentation, and how to write it. I think we can easily help them with that, as far as formatting goes.
+

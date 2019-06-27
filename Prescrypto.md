@@ -39,6 +39,3 @@ Additionally they have a [wiki](https://github.com/Prescrypto/RexChain/wiki/Band
 Originally the project was downstreamed from [NaiveChain](https://github.com/lhartikk/naivechain) but have since removed the tech and started over from scratch.
  However, they currently have a downstream project, [This](https://github.com/GuguNewman/RexChain) though it doesn't look like it's been active recently, Everardo said that the concept was to use the blockchain to handle genetic information.
 
-
-##Overall
-This team is in a very good spot. Everything from the testing, documentation, and development look like they're in full gear.

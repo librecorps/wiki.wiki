@@ -10,7 +10,7 @@ Wouldn't describe themselves as open source, because the project isn't very far 
 
 As of right now they are starting to build the content of the lesson plans they have made using [Unity](https://unity.com/). They've started to think about how they are going to integrate the project with Open Source development, but they haven't implemented anything yet.
 
-They hope to utilize the Open Source tool [IdeaSpace VR](https://www.ideaspacevr.org/) to manage content in the near future. They see the platform for tracking student progress, which mostly be web development, to be the largest potential for Open Source contributions.
+They hope to utilize the Open Source tool [IdeaSpace VR](https://www.ideaspacevr.org/) to manage content in the near future. They see the platform for tracking student progress, which is mostly web development, to be the largest potential for Open Source contributions.
 
 ## Project Management
 - They haven't chosen a project method, daily updates from the developers, but no formal system.

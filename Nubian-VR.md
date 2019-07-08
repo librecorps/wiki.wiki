@@ -5,7 +5,7 @@ As per their motto:
 [Nubian VR](https://nubianvr.com/) wants to use VR to provide teaching materials to places it would otherwise be difficult to get the real examples. They've been working with teachers, researching their needs and the solutions they can provide.
 
 ## Initial Call Notes
-They have a public [github repository](https://github.com/nubianvr-source/nubianvr/tree/master/learning-platform)
+They have a public [github repository](https://github.com/nubianvr-source)
 Wouldn't describe themselves as open source, because the project isn't very far along in terms of development.
 
 As of right now they are starting to build the content of the lesson plans they have made using [Unity](https://unity.com/). They've started to think about how they are going to integrate the project with Open Source development, but they haven't implemented anything yet.

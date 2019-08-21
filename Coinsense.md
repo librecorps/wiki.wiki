@@ -10,6 +10,7 @@ and organizations to collaborate on projects that benefit society.
 ### Github Info
 
 Their organization is: https://github.com/coinsence
+
 Most development seems to happen in their monorepo: https://github.com/Coinsence/coinsence-monorepo
 
 ## Initial Call Notes

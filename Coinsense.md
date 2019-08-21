@@ -7,6 +7,11 @@ and organizations to collaborate on projects that benefit society.
 
 [Coinsense.org](https://coinsense.org) seems to want to use BlockChain to have a real life implementation of the [Theory of Change](https://en.wikipedia.org/wiki/Theory_of_change) methodology by using BlockChain smart contracts to ensure that various organizations work together in a way that's more public and efficient.
 
+### Github Info
+
+Their organization is: https://github.com/coinsence
+Most development seems to happen in their monorepo: https://github.com/Coinsence/coinsence-monorepo
+
 ## Initial Call Notes
 
 11 repos
